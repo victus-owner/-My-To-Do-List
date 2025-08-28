@@ -1,0 +1,156 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Times New Roman', Times, serif';
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, #240046, #3c096c);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Container */
+.todo-container {
+  background: linear-gradient(360deg, #aaa9a5,#bbb4a8e8 );
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Heading */
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+/* Input row */
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #187022;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.input-row button {
+  padding: 10px 16px;
+  border: none;
+  background: #126d15;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  gap: 10px;
+  transition: background 0.2s ease;
+}
+
+.input-row button:hover {
+  background: #7d46fe;
+}
+
+/* Task list */
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 5px 6px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #1b9621;
+  gap: 6px;
+}
+
+#taskList li span {
+  flex: 1;
+  color: #333;
+}
+
+/* Delete button */
+.delete {
+  background: #ff8585;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.delete:hover {
+  background: #ff0000;
+}
+.complete{
+  background: #9fa19e;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.complete:hover{
+  background: #25af2a;
+}
+.completed{
+  text-decoration: line-through;
+}
+
+.filters {
+  margin-top: 1rem;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.filters button {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #eee;
+  cursor: pointer;
+  transition: background 0.2s ease ;
+}
+
+.filters button:hover {
+  background: #8e82dd;
+  color: white;
+}
+
+.task-time {
+  font-size: 0.8rem;
+  color: rgb(97, 95, 95);
+  margin-left: auto; /* push time to right */
+}
+
+.made-by{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  color: rgba(19, 18, 18, 0.545);
+}
+.made-by h5{
+  font-weight: lighter;
+}
